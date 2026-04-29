@@ -23,7 +23,7 @@ Built with a focus on elegant UI/UX, smooth animations, and high conversion for 
 ## 🎨 Tech Stack
 
 - HTML5 / CSS3 / JavaScript *(or React if used)*
-- Responsive Design (Flexbox / Grid)(deft-cheesecake-a749f5.netlify.app)
+- Responsive Design (Flexbox / Grid)((https://deft-cheesecake-a749f5.netlify.app/))
 
 )
 
